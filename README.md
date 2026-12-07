@@ -1,3 +1,5 @@
+> **Archived.** This repository has moved to [bloomberg-terminal](https://github.com/adriandelicdesouza/bloomberg-terminal) at `legacy/equity-research-platform`. Its history was imported there. Development has stopped here.
+
 # Equity Research Platform
 
 A self-hosted application for fundamental equity research and valuation of public companies. It focuses on reproducible, auditable financial calculations: every valuation input is traceable to its source, every output to its calculation steps.
